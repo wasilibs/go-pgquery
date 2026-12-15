@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	github.com/goyek/x v0.4.0
-	github.com/wasilibs/tools v0.0.0-20261124022220-c7820b2b76a6
+	github.com/wasilibs/tools v0.0.0-20261208031407-4ac9f8d1e3be
 )
 
 require (
